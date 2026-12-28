@@ -55,7 +55,7 @@ function useTrackedSnapshot<T extends object, R>(
           "// This is problematic:\n" +
           'const snapshot: Value = useTrackedSnapshot(proxy, (p) => p.prop || ["defaultUnstableValue"]);\n\n' +
           "// This will correctly maintain stability:\n" +
-          "const maybeSnapshot: Value | undefined = useTrackedSnapshot(proxy, (p) => p.prop]);\n" +
+          "const maybeSnapshot: Value | undefined = useTrackedSnapshot(proxy, (p) => p.prop);\n" +
           'const snapshot = useMemo(() => maybeSnapshot ?? ["defaultUnstableValue"], [maybeSnapshot]);\n',
       );
     }
